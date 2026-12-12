@@ -36,3 +36,5 @@ I use AI-assisted development alongside explicit requirements, version control, 
 ## Connect
 
 [GitHub — @aalexfmc](https://github.com/aalexfmc)
+
+[LinkedIn — Alejandro Fernández-Medina](https://www.linkedin.com/in/alejandro-fernandez-medina/)
